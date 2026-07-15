@@ -18,3 +18,5 @@ How to use
 4. Launch your game
 
 If something feels off, click Restore.
+
+https://github.com/htoklu/AetherBoost/releases/tag/v1.0.0
